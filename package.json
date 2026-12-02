@@ -25,7 +25,7 @@
     "fs": "^0.0.1-security",
     "intl-messageformat": "^10.5.0",
     "motion": "^12.40.0",
-    "next": "^16.4.4",
+    "next": "^16.4.6",
     "next-absolute-url": "^1.2.2",
     "next-auth": "^4.24.11",
     "next-mdx-remote": "^6.0.0",

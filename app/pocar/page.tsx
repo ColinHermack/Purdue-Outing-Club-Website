@@ -154,6 +154,21 @@ export default function PocarPage() {
           .
       </p>
 
+      <p className='mb-8 w-3/4'>
+        Once your team is registered in IMLeagues, each team member should pay the race fee on TooCool. Each team member
+        should pay the race fee that applies to them individually, regardless of which division the team is racing in
+        (for example, if you are a college student/POC member, but some members of your team are not college students,
+        then you should pay the POC member fee even though your team is racing in open division).
+      </p>
+
+      <Link
+        className={buttonVariants({ className: "mt-2 mb-8" })}
+        href="https://www.toocoolpurdue.com/TooCOOLPurdueWL/vECItemCatalogOrganizationItems/OrganizationItemsGallery.aspx?Organization=1231
+        "
+      >
+        Pay Race Fee
+      </Link>
+
       <p className='mb-4'>
         Connect with other racers and find a team using the team finder.
       </p>

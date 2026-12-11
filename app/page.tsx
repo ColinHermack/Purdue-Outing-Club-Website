@@ -62,7 +62,7 @@ export default function Home() {
         The Purdue Outing Club fosters a welcoming community that inspires adventure, personal growth, and environmental
         stewardship by making outdoor recreation accessible to students of all experience levels. Through shared 
         excursions, education, and leadership, we support members in building lasting friendships and a lifelong 
-        appreciation for the outdoors.  
+        appreciation for the outdoors.
       </p>
       <p className='mb-10 text-center max-w-[600px]'>
         The club is open to Purdue students and faculty as members, but we often communicate with alumni and 

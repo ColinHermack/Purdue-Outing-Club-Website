@@ -66,7 +66,7 @@ export default function Home() {
       </p>
       <p className='mb-10 text-center max-w-[600px]'>
         The club is open to Purdue students and faculty as members, but we often communicate with alumni and 
-        outdoor professionals worldwide.
+        outdoor professionals worldwide.  
       </p>
       <iframe
         className="mb-10 rounded-lg"
